@@ -15,4 +15,3 @@ test("Multiplication function",()=>{
 test("Division function",()=>{
     expect(div(10,2)).toBe(5)
 })  
-math.test.js
